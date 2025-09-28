@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JACK A5E-A-H-7 - Технические характеристики</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+        
+        .specifications-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        
+        .specifications-table th {
+            background-color: #34495e;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 18px;
+        }
+        
+        .specifications-table td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            vertical-align: top;
+        }
+        
+        .specifications-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .specifications-table tr:hover {
+            background-color: #e8f4f8;
+        }
+        
+        .features-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .features-list li {
+            padding: 5px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .features-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .price-section {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .price-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            min-width: 250px;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .price-card.retail {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .price-card.dealer {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .price-label {
+            font-size: 16px;
+            margin-bottom: 10px;
+            opacity: 0.9;
+        }
+        
+        .price-amount {
+            font-size: 32px;
+            font-weight: bold;
+        }
+        
+        .auto-features {
+            background-color: #e8f4f8;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .specifications-table {
+                font-size: 14px;
+            }
+            
+            .specifications-table th,
+            .specifications-table td {
+                padding: 10px;
+            }
+            
+            .price-section {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .price-card {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Швейная машина JACK A5E-A-H-7</h1>
+        
+        <table class="specifications-table">
+            <tr>
+                <th colspan="2">Технические характеристики</th>
+            </tr>
+            <tr>
+                <td><strong>Наименование оборудования</strong></td>
+                <td>JACK A5E-A-H-7</td>
+            </tr>
+            <tr>
+                <td><strong>Характеристики и описание</strong></td>
+                <td>
+                    <ul class="features-list">
+                        <li>✓ Декоративные строчки (9 встроенных дизайнов)</li>
+                        <li>✓ Электронная настройка длины стежка с точностью до 0.1 мм</li>
+                        <li>✓ Для средних и тяжелых тканей</li>
+                        <li>✓ Длина стежка до 7 мм</li>
+                        <li>✓ Подъем лапки 5-13 мм</li>
+                        <li>✓ Макс. скорость шитья 3500 об/мин</li>
+                        <li>✓ Автоматическая система смазки (закрытый масляный поддон)</li>
+                        <li>✓ Голосовое сопровождение</li>
+                        <li>✓ USB-порт</li>
+                        <li>✓ LED подсветка рабочей зоны</li>
+                        <li class="auto-features">
+                            <strong>Автоматические функции:</strong><br>
+                            Обрезка нити, позиционер иглы, закрепка, подъем лапки
+                        </li>
+                        <li>✓ Встроенный в голову серводвигатель с блоком управления</li>
+                    </ul>
+                </td>
+            </tr>
+        </table>
+        
+        <div class="price-section">
+            <div class="price-card retail">
+                <div class="price-label">Розничная цена</div>
+                <div class="price-amount">580 $</div>
+            </div>
+            <div class="price-card dealer">
+                <div class="price-label">Дилерская цена</div>
+                <div class="price-amount">490 $</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
